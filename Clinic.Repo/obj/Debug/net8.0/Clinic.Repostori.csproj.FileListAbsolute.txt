@@ -1,0 +1,17 @@
+E:\Coding\ClinicApiSystem\Clinic.Repostori\bin\Debug\net8.0\Clinic.Repostori.deps.json
+E:\Coding\ClinicApiSystem\Clinic.Repostori\bin\Debug\net8.0\Clinic.Repostori.runtimeconfig.json
+E:\Coding\ClinicApiSystem\Clinic.Repostori\bin\Debug\net8.0\Clinic.Repostori.dll
+E:\Coding\ClinicApiSystem\Clinic.Repostori\bin\Debug\net8.0\Clinic.Repostori.pdb
+E:\Coding\ClinicApiSystem\Clinic.Repostori\bin\Debug\net8.0\Clinic.Domain.dll
+E:\Coding\ClinicApiSystem\Clinic.Repostori\bin\Debug\net8.0\Clinic.Domain.pdb
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.csproj.AssemblyReference.cache
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.GeneratedMSBuildEditorConfig.editorconfig
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.AssemblyInfoInputs.cache
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.AssemblyInfo.cs
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.csproj.CoreCompileInputs.cache
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.R.4122E3CF.Up2Date
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.dll
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\refint\Clinic.Repostori.dll
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.pdb
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\Clinic.Repostori.genruntimeconfig.cache
+E:\Coding\ClinicApiSystem\Clinic.Repostori\obj\Debug\net8.0\ref\Clinic.Repostori.dll

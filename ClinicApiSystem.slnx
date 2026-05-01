@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Clinic.Domain/Clinic.Domain.csproj" />
+  <Project Path="Clinic.Repo/Clinic.Repo.csproj" />
+  <Project Path="Clinic.Service/Clinic.Service.csproj" />
+  <Project Path="ClinicApiSystem/ClinicApiSystem.csproj" />
+  <Project Path="Service Abstraction/Service Abstraction.csproj" />
+</Solution>

@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Coding\\ClinicApiSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|e:\\coding\\clinicapisystem\\clinicapisystem\\controllers\\drugscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|solutionrelative:clinicapisystem\\controllers\\drugscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7084E2C-E46E-3903-6F38-716FB220971A}|Clinic.Service\\Clinic.Service.csproj|e:\\coding\\clinicapisystem\\clinic.service\\drugservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7084E2C-E46E-3903-6F38-716FB220971A}|Clinic.Service\\Clinic.Service.csproj|solutionrelative:clinic.service\\drugservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A4E02B-B155-829C-4579-27B79D53BA0D}|Clinic.Repo\\Clinic.Repo.csproj|e:\\coding\\clinicapisystem\\clinic.repo\\data\\identityseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34A4E02B-B155-829C-4579-27B79D53BA0D}|Clinic.Repo\\Clinic.Repo.csproj|solutionrelative:clinic.repo\\data\\identityseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7084E2C-E46E-3903-6F38-716FB220971A}|Clinic.Service\\Clinic.Service.csproj|e:\\coding\\clinicapisystem\\clinic.service\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7084E2C-E46E-3903-6F38-716FB220971A}|Clinic.Service\\Clinic.Service.csproj|solutionrelative:clinic.service\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|e:\\coding\\clinicapisystem\\clinicapisystem\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|solutionrelative:clinicapisystem\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7084E2C-E46E-3903-6F38-716FB220971A}|Clinic.Service\\Clinic.Service.csproj|e:\\coding\\clinicapisystem\\clinic.service\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7084E2C-E46E-3903-6F38-716FB220971A}|Clinic.Service\\Clinic.Service.csproj|solutionrelative:clinic.service\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|e:\\coding\\clinicapisystem\\clinicapisystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|solutionrelative:clinicapisystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicApiSystem\\appsettings.json",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\appsettings.json",
+              "RelativeToolTip": "ClinicApiSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T12:36:17.493Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DrugsController.cs",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\Controllers\\DrugsController.cs",
+              "RelativeDocumentMoniker": "ClinicApiSystem\\Controllers\\DrugsController.cs",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\Controllers\\DrugsController.cs",
+              "RelativeToolTip": "ClinicApiSystem\\Controllers\\DrugsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T00:54:14.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DrugService.cs",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\Clinic.Service\\DrugService.cs",
+              "RelativeDocumentMoniker": "Clinic.Service\\DrugService.cs",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\Clinic.Service\\DrugService.cs",
+              "RelativeToolTip": "Clinic.Service\\DrugService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T00:49:14.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IdentitySeed.cs",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\Clinic.Repo\\Data\\IdentitySeed.cs",
+              "RelativeDocumentMoniker": "Clinic.Repo\\Data\\IdentitySeed.cs",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\Clinic.Repo\\Data\\IdentitySeed.cs",
+              "RelativeToolTip": "Clinic.Repo\\Data\\IdentitySeed.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDUAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:47:17.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\Clinic.Service\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Clinic.Service\\AppointmentService.cs",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\Clinic.Service\\AppointmentService.cs",
+              "RelativeToolTip": "Clinic.Service\\AppointmentService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:30:04.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "ClinicApiSystem\\Controllers\\PatientsController.cs",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "ClinicApiSystem\\Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:09:44.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\Clinic.Service\\PatientService.cs",
+              "RelativeDocumentMoniker": "Clinic.Service\\PatientService.cs",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\Clinic.Service\\PatientService.cs",
+              "RelativeToolTip": "Clinic.Service\\PatientService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA1wDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:44:25.206Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Coding\\ClinicApiSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|e:\\coding\\clinicapisystem\\clinicapisystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D6920CC9-12D0-878E-5A55-E06EE1D7EF8D}|ClinicApiSystem\\ClinicApiSystem.csproj|solutionrelative:clinicapisystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicApiSystem\\appsettings.json",
+              "ToolTip": "E:\\Coding\\ClinicApiSystem\\ClinicApiSystem\\appsettings.json",
+              "RelativeToolTip": "ClinicApiSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T12:36:17.493Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
